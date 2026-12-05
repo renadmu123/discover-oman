@@ -4,6 +4,7 @@ GCET ID: 250029
 UWE ID: 26036527
 
 The starting page: index.html
+Live website: https://renadmu123.github.io/discover-oman/
 
 How to run:
 1) Unzip the folder
@@ -19,5 +20,5 @@ css/style.css
 js/script.js
 images/
 
-Internet is needed to load the Google Fonts (Marcellus and Nunito Sans).
-No setup or database is needed.
+Internet is needed to load the Google Fonts (Marcellus and Nunito Sans)
+No setup or database is needed
