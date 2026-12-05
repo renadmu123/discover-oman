@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Oman | Book Now</title>
+  <!-- to get the same fonts as in my branding guide -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;700&display=swap">
+  <!-- Link the CSS file to the page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header: The same on every page -->
+  <header>
+    <a href="index.html"><img src="images/discover-oman-logo-white.svg" alt="Discover Oman logo" class="logo"></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="tours-events.html">Tours & Events</a>
+      <a href="about.html">About Us</a>
+      <a href="book.html" class="btn">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- Main content of the booking page -->
+  <main class="book-page">
+
+    <!-- Booking form  -->
+    <section>
+      <h1 class="form-title">Book Your Trip</h1>
+
+      <form id="booking-form" onsubmit="return confirmBooking()">
+        <div class="form-grid">
+
+          <!-- Full name -->
+          <div class="full">
+            <label for="fullname">Full Name*</label>
+            <input type="text" id="fullname" name="fullname" required>
+          </div>
+
+          <div>
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div>
+            <label for="phone">Phone*</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{8}" title="Enter an 8 digit phone number">
+          </div>
+
+          <!-- The value of each option is its price in OMR -->
+          <div>
+            <label for="trip">Tour or event*</label>
+            <select id="trip" name="trip" required onchange="updateTotal()">
+              <option value="">Choose a tour or event</option>
+              <option value="25">Turtle Night at Ras Al Hadd (25 OMR)</option>
+              <option value="15">Wahiba Desert Evening (15 OMR)</option>
+              <option value="20">Nizwa Fort &amp; Souq (20 OMR)</option>
+              <option value="15">Wadi Bani Khalid Swim (15 OMR)</option>
+              <option value="10">Musandam Dhow Cruise (10 OMR)</option>
+              <option value="5">Desert Quad Bike (5 OMR)</option>
+              <option value="2">Muscat Nights (2 OMR)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="date">Date*</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+
+          <!-- Number of people -->
+          <div>
+            <p class="label">People</p>
+            <div class="people">
+              <button type="button" id="minus" class="count-btn" onclick="removePerson()">-</button>
+              <span id="people-count">1</span>
+              <button type="button" id="plus" class="count-btn" onclick="addPerson()">+</button>
+            </div>
+          </div>
+
+          <!-- Total price box -->
+          <div class="total-box">
+            <p>Total</p>
+            <p id="total">0 OMR</p>
+          </div>
+
+        </div>
+
+        <!-- Privacy information -->
+        <label class="agree">
+          <input type="checkbox" id="agree" required>
+          I agree to the privacy policy
+        </label>
+        <p class="privacy">We only use your details to confirm your booking. We never share them with anyone.</p>
+
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+    </section>
+
+    <!-- Arch photo on right side -->
+    <img src="images/oman.jpg" alt="Sultan Qaboos Grand Mosque arches" class="book-image">
+
+    <!-- Confirmation message (hidden until the form is sent) -->
+    <div id="confirmation" class="popup">
+      <div class="popup-box">
+        <p class="tick">&#10003;</p>
+        <h2>Thank you!</h2>
+        <p>Your booking has been received.<br>We'll email you within 24 hours.</p>
+        <a href="index.html" class="btn">Back to Home</a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- wave shape on top of the footer -->
+  <img src="images/wave.svg" alt="" class="wave">
+
+  <!-- Footer: contact and external links -->
+  <footer>
+    <p>
+      <a href="mailto:info@discoveroman.om">Contact</a> ·
+      <a href="https://www.instagram.com" target="_blank">Instagram</a> ·
+      <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+    </p>
+  </footer>
+
+  <!-- Link the JavaScript file to the page -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

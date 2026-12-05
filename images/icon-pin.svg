@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Map pin icon (Every region) -->
+  <path d="M16 29 C16 29 6 19 6 12 A10 10 0 0 1 26 12 C26 19 16 29 16 29 Z" fill="none" stroke="#0E5E6F" stroke-width="2"/>
+  <circle cx="16" cy="12" r="3.5" fill="none" stroke="#0E5E6F" stroke-width="2"/>
+</svg>

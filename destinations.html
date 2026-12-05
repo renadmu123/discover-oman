@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Oman | Destinations</title>
+  <!-- to get the same fonts as in my branding guide -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;700&display=swap">
+  <!-- Link the CSS file to the page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header: The same on every page -->
+  <header>
+    <a href="index.html"><img src="images/discover-oman-logo-white.svg" alt="Discover Oman logo" class="logo"></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html" class="active">Destinations</a>
+      <a href="tours-events.html">Tours & Events</a>
+      <a href="about.html">About Us</a>
+      <a href="book.html" class="btn">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- Main content of the destinations page -->
+  <main>
+
+    <!-- big image with a title -->
+    <section class="banner banner-destinations">
+      <h1>Destinations</h1>
+    </section>
+
+    <!-- Filter buttons: show only sea, desert or mountain places -->
+   <div class="filters">
+      <button id="btn-all" class="filter-btn selected" onclick="showPlaces('block', 'block', 'block', 'block', 'btn-all')">All</button>
+      <button id="btn-sea" class="filter-btn" onclick="showPlaces('block', 'none', 'none', 'none', 'btn-sea')">Sea</button>
+      <button id="btn-desert" class="filter-btn" onclick="showPlaces('none', 'none', 'block', 'none', 'btn-desert')">Desert</button>
+      <button id="btn-mountains" class="filter-btn" onclick="showPlaces('none', 'block', 'none', 'block', 'btn-mountains')">Mountains</button>
+   </div>
+
+    <!-- Destination cards: photo, name and region -->
+    <section class="places">
+
+      <div class="place" id="salalah">
+        <img src="images/salalah.jpg" alt="Green hills and waterfalls in Salalah">
+        <h2>Salalah</h2>
+        <p>Dhofar</p>
+      </div>
+
+      <div class="place" id="wadi-shab">
+        <img src="images/landscape.jpg" alt="Red rocks and green water in Wadi Shab">
+        <h2>Wadi Shab</h2>
+        <p>South Al Sharqiyah</p>
+      </div>
+
+      <div class="place" id="wahiba">
+        <img src="images/dunes-and-sun.jpg" alt="Golden sand dunes in Wahiba Sands">
+        <h2>Wahiba Sands</h2>
+        <p>North Al Sharqiyah</p>
+      </div>
+
+      <div class="place" id="nizwa-fort">
+        <img src="images/nizwa-fort.jpg" alt="Nizwa Fort tower">
+        <h2>Nizwa</h2>
+        <p>Al Dakhiliyah</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- wave shape on top of the footer -->
+  <img src="images/wave.svg" alt="" class="wave">
+
+  <!-- Footer: contact and external links -->
+  <footer>
+    <p>
+      <a href="mailto:info@discoveroman.om">Contact</a> ·
+      <a href="https://www.instagram.com" target="_blank">Instagram</a> ·
+      <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+    </p>
+  </footer>
+
+  <!-- Link the JavaScript file to the page -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,717 @@
+/* General styles for the whole website */
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px;
+  color: #1F2A30;
+  background-color: #FAF7F2;
+  /*keep the footer at the bottom*/
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/*main fills the empty space*/
+main {
+  flex: 1;
+}
+
+h1, h2 {
+  font-family: 'Marcellus', serif;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Main button (Book Now, Explore, Book, Confirm Booking) */
+.btn {
+  display: inline-block;
+  background-color: #A9532B;
+  color: white;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Smaller button for the tour and event cards */
+.btn.small {
+  font-size: 14px;
+  padding: 5px 18px;
+  border-radius: 20px;
+}
+
+
+/*Header*/
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 30px 0 20px;
+  background-color: #0E5E6F;
+}
+
+.logo {
+  height: 50px;
+  display: block;
+}
+
+/* Menu links: sand colour, 24px apart */
+nav a {
+  color: #E8D5B5;
+  font-size: 15px;
+  margin-left: 24px;
+}
+
+/* Line under the page the user is on */
+nav a.active {
+  border-bottom: 2px solid #E8D5B5;
+  padding-bottom: 4px;
+}
+
+/* Book Now inside the menu stays white */
+nav a.btn {
+  color: white;
+}
+
+
+/*Footer with wave*/
+.wave {
+  display: block;
+  width: 100%;
+  height: 30px;
+}
+
+footer {
+  background-color: #0E5E6F;
+  color: #FAF7F2;
+  font-size: 14px;
+  text-align: center;
+  padding: 10px 20px 25px;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+/*Home page*/
+
+/*dark layer on the photo so the text is clear*/
+.hero {
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("../images/mainpage.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  margin: 20px 30px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  padding-top: 80px;
+  box-sizing: border-box;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 6px 0 30px;
+}
+
+/*3 cards in the middle*/
+.cards {
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  gap: 100px;
+  justify-content: center;
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+/* Arch shape (like the fort windows) */
+.card img {
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 100px 100px 0 0;
+}
+
+.card h2 {
+  color: #0E5E6F;
+  font-size: 22px;
+  margin: 6px 0 0;
+}
+
+
+/*Banner used on Destinations and About Us*/
+.banner {
+  background-size: cover;
+  background-position: center;
+  height: 120px;
+  margin: 20px 30px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  padding-top: 35px;
+  box-sizing: border-box;
+}
+
+.banner h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+/* Each page has its own banner photo */
+.banner-destinations {
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("../images/ships-in-a-sea.jpg");
+}
+
+.banner-about {
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("../images/ship.jpg");
+}
+
+
+/*Filter buttons*/
+.filters {
+  margin: 0 30px 20px;
+}
+
+.filter-btn {
+  background-color: white;
+  color: #0E5E6F;
+  border: 1px solid #0E5E6F;
+  border-radius: 20px;
+  padding: 5px 20px;
+  margin-right: 8px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* The filter that is chosen now */
+.filter-btn.selected {
+  background-color: #0E5E6F;
+  color: white;
+}
+
+
+/*Destinations page*/
+.places {
+  display: grid;
+  grid-template-columns: 200px 200px 200px 200px;
+  gap: 40px;
+  justify-content: center;
+  padding: 0 30px 30px;
+  text-align: center;
+}
+
+.place img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 100px 100px 0 0;
+}
+
+.place h2 {
+  color: #0E5E6F;
+  font-size: 20px;
+  margin: 6px 0 0;
+}
+
+.place p {
+  font-size: 14px;
+  margin: 2px 0 0;
+}
+
+
+/*Tours & Events page*/
+.page-title {
+  color: #0E5E6F;
+  font-size: 40px;
+  text-align: center;
+  margin: 20px 0 15px;
+}
+
+.section-title {
+  color: #0E5E6F;
+  font-size: 28px;
+  margin: 0 30px 12px;
+}
+
+/* Tour cards: 4 columns */
+.tours {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 0 30px 20px;
+}
+
+.tour {
+  background-color: white;
+  border: 1px solid #0E5E6F;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+}
+
+.tour img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.tour h3 {
+  color: #0E5E6F;
+  font-size: 15px;
+  margin: 8px 0 4px;
+}
+
+.tour p {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+/* Event cards: 3 columns */
+.events {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 0 30px 30px;
+}
+
+/*event card: date, text and button*/
+.event {
+  display: flex;
+  background-color: white;
+  border: 1px solid #0E5E6F;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.event-date {
+  background-color: #A9532B;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  width: 50px;
+  text-align: center;
+  padding-top: 12px;
+}
+
+.event-date span {
+  font-size: 13px;
+}
+
+.event-info {
+  flex: 1;
+  padding: 10px 12px;
+}
+
+.event-info h3 {
+  color: #0E5E6F;
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+.event-info p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Book button at the bottom right of the event card */
+.event .btn {
+  align-self: flex-end;
+  margin: 10px;
+}
+
+
+/*About Us page*/
+.about {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  padding: 0 30px 30px;
+}
+
+.about > img {
+  width: 280px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 140px 140px 0 0;
+}
+
+.about h2 {
+  color: #0E5E6F;
+  font-size: 28px;
+  margin: 0 0 10px;
+}
+
+.about h2.small-title {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+/* Three reason boxes: 3 columns */
+.reasons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.reason {
+  background-color: white;
+  border: 1px solid #E8D5B5;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.reason img {
+  width: 28px;
+  height: 28px;
+}
+
+.reason h3 {
+  font-size: 15px;
+  margin: 6px 0 4px;
+}
+
+.reason p {
+  font-size: 14px;
+  margin: 0;
+}
+
+
+/*Book Now page*/
+
+/* Form on the left, arch photo on the right */
+.book-page {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  padding: 20px 30px 30px;
+}
+
+.form-title {
+  color: #0E5E6F;
+  font-size: 40px;
+  margin: 0 0 10px;
+}
+
+/* Form fields: 2 columns */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 15px;
+}
+
+/* Full Name takes both columns */
+.full {
+  grid-column: 1 / 3;
+}
+
+label,
+.label {
+  display: block;
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #BBBBBB;
+  border-radius: 6px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+/* People counter: - number + */
+.people {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.count-btn {
+  width: 34px;
+  height: 34px;
+  background-color: white;
+  border: 1px solid #0E5E6F;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#people-count {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Total price box (sand colour from the branding guide) */
+.total-box {
+  background-color: #E8D5B5;
+  border-radius: 8px;
+  padding: 8px 15px;
+}
+
+.total-box p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.total-box #total {
+  font-family: 'Marcellus', serif;
+  font-size: 26px;
+  color: #A9532B;
+  text-align: center;
+}
+
+/* Privacy checkbox and text */
+.agree {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.agree input {
+  width: auto;
+}
+
+.privacy {
+  font-size: 13px;
+  margin: 4px 0 15px;
+}
+
+/* Arch photo on the right */
+.book-image {
+  width: 300px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 150px 150px 0 0;
+}
+
+/*thank you message, hidden at first*/
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(250, 247, 242, 0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px 40px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.popup-box h2 {
+  color: #0E5E6F;
+  margin: 10px 0;
+}
+
+.tick {
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: #0E5E6F;
+  color: white;
+  font-size: 26px;
+}
+/*Responsive design for tablet and mobile*/
+
+/*Tablet screen size*/
+@media (max-width: 900px) {
+
+  /* Home: cards closer together */
+  .cards {
+    gap: 40px;
+  }
+
+  /* Destinations: 2 columns instead of 4 */
+  .places {
+    grid-template-columns: 200px 200px;
+  }
+
+  /* Tours and events: 2 columns */
+  .tours,
+  .events {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* About: photo on top, text under it */
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about > img {
+    justify-self: center;
+  }
+
+  /* Book Now: form only, hide the big arch photo */
+  .book-page {
+    grid-template-columns: 1fr;
+  }
+
+  .book-image {
+    display: none;
+  }
+}
+
+/*Mobile screen size*/
+@media (max-width: 500px) {
+
+  /* header on mobile*/
+  header {
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  .logo {
+    height: 40px;
+  }
+
+  nav {
+    width: 100%;
+    text-align: center;
+  }
+
+  nav a {
+    font-size: 13px;
+    margin: 0 6px;
+  }
+
+  /*Book Now on the top right*/
+  nav a.btn {
+    position: absolute;
+    top: 14px;
+    right: 12px;
+    margin: 0;
+    padding: 7px 14px;
+  }
+
+  /* Smaller page titles */
+  .hero h1,
+  .banner h1,
+  .page-title,
+  .form-title {
+    font-size: 30px;
+  }
+
+  /* Smaller hero and banner */
+  .hero {
+    height: 240px;
+    margin: 15px;
+    padding: 60px 15px 0;
+  }
+
+  .banner {
+    margin: 15px;
+  }
+
+  /*space between filter buttons*/
+  .filters {
+    margin: 0 15px 15px;
+  }
+
+  .filter-btn {
+    margin-bottom: 8px;
+  }
+
+  /* Home: three small arches in one row */
+  .cards {
+    grid-template-columns: 110px 110px 110px;
+    gap: 15px;
+  }
+
+  .card img {
+    width: 110px;
+    height: 130px;
+    border-radius: 55px 55px 0 0;
+  }
+
+  .card h2 {
+    font-size: 15px;
+  }
+
+  /* Destinations: two arches in each row */
+  .places {
+    grid-template-columns: 170px 170px;
+    gap: 15px;
+  }
+
+  .place img {
+    width: 170px;
+    height: 210px;
+    border-radius: 85px 85px 0 0;
+  }
+
+  /* The other grids become 1 column */
+  .tours,
+  .events,
+  .reasons,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tours,
+  .events,
+  .about,
+  .book-page {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .section-title {
+    margin-left: 15px;
+  }
+
+  /* Full Name no longer needs to cover 2 columns */
+  .full {
+    grid-column: auto;
+  }
+
+  /* About photo a little smaller */
+  .about > img {
+    width: 240px;
+    height: 280px;
+    border-radius: 120px 120px 0 0;
+  }
+
+  /* Confirmation box fits the phone screen */
+  .popup-box {
+    margin: 15px;
+    padding: 25px 20px;
+  }
+}

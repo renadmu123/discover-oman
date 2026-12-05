@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="160" viewBox="0 0 230 80">
+  <!-- Discover Oman logo: compass rising in a fort window over dunes and sea -->
+  <defs>
+    <clipPath id="arch">
+      <path d="M3 75 V34 A20 20 0 0 1 43 34 V75Z"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(6 2)">
+    <!-- Landscape inside the arch -->
+    <g clip-path="url(#arch)">
+      <rect width="46" height="80" fill="#FAF7F2"/>
+      <path d="M0 52 Q 14 42 28 50 T 46 47 V80 H0Z" fill="#E8D5B5"/>
+      <path d="M0 61 q6 -4 11 0 t11 0 t12 0 t12 0 V80 H0Z" fill="#0E5E6F"/>
+    </g>
+    <!-- Arch outline (fort window) -->
+    <path d="M3 75 V34 A20 20 0 0 1 43 34 V75" fill="none" stroke="#0E5E6F" stroke-width="2"/>
+    <!-- Compass (replaces the sun) -->
+    <g transform="translate(23 33)">
+      <circle r="9" fill="none" stroke="#0E5E6F" stroke-width="1"/>
+      <path d="M0 -8 L2 -2 L0 0 L-2 -2Z" fill="#C4693D"/>
+      <path d="M0 8 L2 2 L0 0 L-2 2Z" fill="#0E5E6F"/>
+      <path d="M-8 0 L-2 -2 L0 0 L-2 2Z" fill="#0E5E6F"/>
+      <path d="M8 0 L2 -2 L0 0 L2 2Z" fill="#0E5E6F"/>
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="64" y="38" font-family="Marcellus, serif" font-size="12" letter-spacing="4.5" fill="#0E5E6F">DISCOVER</text>
+  <text x="62" y="68" font-family="Marcellus, serif" font-size="34" letter-spacing="3" fill="#0E5E6F">OMAN</text>
+</svg>

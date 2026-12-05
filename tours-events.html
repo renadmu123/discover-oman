@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Oman | Tours & Events</title>
+  <!-- to get the same fonts as in my branding guide -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;700&display=swap">
+  <!-- Link the CSS file to the page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header: The same on every page -->
+  <header>
+    <a href="index.html"><img src="images/discover-oman-logo-white.svg" alt="Discover Oman logo" class="logo"></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="tours-events.html" class="active">Tours & Events</a>
+      <a href="about.html">About Us</a>
+      <a href="book.html" class="btn">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- the main content of the page -->
+  <main>
+
+    <h1 class="page-title">Tours &amp; Events</h1>
+
+    <!-- Filter buttons -->
+   <div class="filters">
+      <button id="show-all" class="filter-btn selected" onclick="showSections('block', 'block', 'show-all')">All</button>
+      <button id="show-tours" class="filter-btn" onclick="showSections('block', 'none', 'show-tours')">Tours</button>
+      <button id="show-events" class="filter-btn" onclick="showSections('none', 'block', 'show-events')">Events</button>
+   </div>
+
+    <!-- The tours with the prices, duration, and the location and booking button -->
+    <section id="tours-section">
+      <h2 class="section-title">Guided Tours</h2>
+      <div class="tours">
+
+        <div class="tour">
+          <img src="images/turtle.jpg" alt="Sea turtle on the beach at Ras Al Hadd">
+          <h3>Turtle Night at Ras Al Hadd</h3>
+          <p>3 Hours · 25 OMR</p>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+        <div class="tour">
+          <img src="images/dunes.jpg" alt="Sand dunes at sunset in Wahiba">
+          <h3>Wahiba Desert Evening</h3>
+          <p>2 Hours · 15 OMR</p>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+        <div class="tour">
+          <img src="images/nizwa.jpg" alt="Nizwa Fort and old souq">
+          <h3>Nizwa Fort &amp; Souq</h3>
+          <p>4 Hours · 20 OMR</p>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+        <div class="tour">
+          <img src="images/lake.jpg" alt="Clear turquoise water in Wadi Bani Khalid">
+          <h3>Wadi Bani Khalid Swim</h3>
+          <p>2 Hours · 15 OMR</p>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Upcoming events: date, name, place, time, price and booking button -->
+    <section id="events-section">
+      <h2 class="section-title">Upcoming Events</h2>
+      <div class="events">
+
+        <div class="event">
+          <div class="event-date">15<br><span>DEC</span></div>
+          <div class="event-info">
+            <h3>Musandam Dhow Cruise</h3>
+            <p>Khasab · 9 PM</p>
+            <p>10 OMR</p>
+          </div>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+        <div class="event">
+          <div class="event-date">21<br><span>DEC</span></div>
+          <div class="event-info">
+            <h3>Desert Quad Bike</h3>
+            <p>Wahiba Sands · 4 PM</p>
+            <p>5 OMR</p>
+          </div>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+        <div class="event">
+          <div class="event-date">28<br><span>DEC</span></div>
+          <div class="event-info">
+            <h3>Muscat Nights</h3>
+            <p>Al Amerat Park · 6 PM</p>
+            <p>2 OMR</p>
+          </div>
+          <a href="book.html" class="btn small">Book</a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- wave shape on top of the footer -->
+  <img src="images/wave.svg" alt="" class="wave">
+
+  <!-- Footer: contact and external links -->
+  <footer>
+    <p>
+      <a href="mailto:info@discoveroman.om">Contact</a> ·
+      <a href="https://www.instagram.com" target="_blank">Instagram</a> ·
+      <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
+    </p>
+  </footer>
+
+  <!-- Link the JavaScript file to the page -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
